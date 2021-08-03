@@ -15,3 +15,7 @@ This package does support [NVENC](https://en.wikipedia.org/wiki/Nvidia_NVENC) bu
 # dnf install nvidia-driver-cuda
 # systemctl reboot
 ```
+
+### Archlinux
+
+https://wiki.archlinux.org/title/NVIDIA#Hardware_accelerated_video_encoding_with_NVENC
