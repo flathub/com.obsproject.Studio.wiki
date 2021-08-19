@@ -1,11 +1,9 @@
-# Plugins
-
 OBS Studio supports loading custom plugins that provide extra functionality to
 the application. Plugins can provide new source types, new filters, or enhance
 existing features of the application. There is a variety of plugins available
 for Windows, Mac, and Linux.
 
-## Installing Plugins
+# Installing Plugins
 
 Using Flatpak, it is possible to install OBS Studio plugins using two different
 methods:
@@ -26,7 +24,7 @@ less secure, doesn't handle sandboxing permissions, and may potentially lead
 to crashes. Use with caution.
 
 
-## Distributing Plugins on Flathub
+# Distributing Plugins on Flathub
 
 OBS Studio plugins can be distributed on Flathub as Flatpak extensions. This is
 the preferred method of distributing plugins. By using Flatpak for distribution,
@@ -46,7 +44,7 @@ plugin distributed on Flathub][input-overlay].
 After creating each one of them, you can submit your plugin to Flathub by following
 the [app submission guidelines][app-submission-guidelines].
 
-### Flatpak Manifest
+## Flatpak Manifest
 
 This is the most relevant file as it describes how Flathub should build and publish
 your code. It is important to follow the following rules:
@@ -85,7 +83,7 @@ modules:
         path: com.obsproject.Studio.Plugin.MyShinyPlugin.metainfo.xml
 ```
 
-### AppStream Metadata
+## AppStream Metadata
 
 This is a simple XML file containing information about your plugin. Here's an example:
 
@@ -103,7 +101,7 @@ This is a simple XML file containing information about your plugin. Here's an ex
 </component>
 ```
 
-### flathub.json
+## flathub.json
 
 Used to indicate which architectures the plugin should be built on. Usually
 it should look like this:
@@ -116,7 +114,6 @@ it should look like this:
 ```
 **Notice that OBS Studio is currently only available for x86_64 on Flathub.**
 
----
 
 [app-submission-guidelines]: https://github.com/flathub/flathub/wiki/App-Submission
 [input-overlay]: https://github.com/flathub/com.obsproject.Studio.Plugin.InputOverlay
