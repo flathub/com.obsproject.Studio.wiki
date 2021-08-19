@@ -16,6 +16,8 @@ This is the easiest and safest method to install plugins. Plugins distributed
 as Flatpak extensions on Flathub can easily be installed using your preferred
 app store, such as GNOME Software, KDE's Discover, or the elementary app store.
 
+[[/assets/gnome-software-obs-addons.png | GNOME Software showing OBS Studio plugins]]
+
 ### Method 2: Config Folder
 
 The second way to install plugins is copying the shared library into the
@@ -38,7 +40,11 @@ plugins can request additional permissions and alter some aspects of the sandbox
    name, a description, and the license.
  3. **flathub.json** with Flathub build options.
 
-The [input overlay plugin is an example of a plugin distributed on Flathub][input-overlay].
+These files are described below. The [input overlay plugin is an example of a
+plugin distributed on Flathub][input-overlay].
+
+After creating each one of them, you can submit your plugin to Flathub by following
+the [app submission guidelines][app-submission-guidelines].
 
 ### Flatpak Manifest
 
@@ -110,4 +116,7 @@ it should look like this:
 ```
 **Notice that OBS Studio is currently only available for x86_64 on Flathub.**
 
+---
+
+[app-submission-guidelines]: https://github.com/flathub/flathub/wiki/App-Submission
 [input-overlay]: https://github.com/flathub/com.obsproject.Studio.Plugin.InputOverlay
