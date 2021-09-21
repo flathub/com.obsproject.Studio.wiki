@@ -44,7 +44,7 @@ plugin distributed on Flathub][input-overlay].
 After creating each one of them, you can submit your plugin to Flathub by following
 the [app submission guidelines][app-submission-guidelines].
 
-## Flatpak Manifest
+## 1. Flatpak Manifest
 
 This is the most relevant file as it describes how Flathub should build and publish
 your code. It is important to follow the following rules:
@@ -83,7 +83,7 @@ modules:
         path: com.obsproject.Studio.Plugin.MyShinyPlugin.metainfo.xml
 ```
 
-## AppStream Metadata
+## 2. AppStream Metadata
 
 This is a simple XML file containing information about your plugin. Here's an example:
 
@@ -101,7 +101,7 @@ This is a simple XML file containing information about your plugin. Here's an ex
 </component>
 ```
 
-## flathub.json
+## 3. flathub.json
 
 Used to indicate which architectures the plugin should be built on. Usually
 it should look like this:
