@@ -63,7 +63,7 @@ id: com.obsproject.Studio.Plugin.MyShinyPlugin
 branch: stable
 runtime: com.obsproject.Studio
 runtime-version: stable
-sdk: org.kde.Sdk//5.15
+sdk: org.kde.Sdk//5.15-21.08
 build-extension: true
 separate-locales: false
 appstream-compose: false
